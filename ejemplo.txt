@@ -1,0 +1,5 @@
+Este es un archivo de ejemplo para probar la lectura de archivos.
+Contiene varias líneas de texto.
+Puede ser usado para los ejercicios 3 y 5 sobre manejo de excepciones.
+¡Disfrute probando el código!
+
